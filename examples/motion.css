@@ -1,0 +1,5 @@
+@keyframes slide-in {
+  from { top: 0; opacity: 0; }
+  to { top: 12px; opacity: 1; }
+}
+.card { animation: slide-in .4s ease; transition: all .2s; will-change: all; }

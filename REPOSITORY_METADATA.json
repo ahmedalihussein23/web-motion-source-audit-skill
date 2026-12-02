@@ -1,0 +1,13 @@
+{
+  "name": "web-motion-source-audit-skill",
+  "description": "Static CSS scan for a few web-motion patterns that merit human review.",
+  "visibility": "public",
+  "topics": [
+    "agent-skills",
+    "web-animation",
+    "css",
+    "accessibility",
+    "frontend",
+    "python"
+  ]
+}
