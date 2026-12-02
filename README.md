@@ -65,7 +65,7 @@ The design-audit space already includes broader code and rendered-interface revi
 
 | Surface | Status |
 |---|---|
-| Agent Skills CLI discovery/install | Local-source install tested; GitHub URL install pending publication; see `TESTING.md` |
+| Agent Skills CLI discovery/install | Public GitHub-source install tested with the Agent Skills CLI for Codex; target runtime not tested; see `TESTING.md` |
 | Claude Code | CLI file-placement tested; runtime not tested |
 | OpenAI Codex | CLI local install tested; runtime not tested |
 | GitHub Copilot | CLI file-placement tested; runtime not tested |
@@ -95,3 +95,4 @@ MIT License. The first version was extracted from the maintainer's [`engineering
 ## Contributing
 
 Contributions should include a focused example, tests for executable behavior, clear limits, and no private data or credentials.
+
