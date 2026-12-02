@@ -13,7 +13,15 @@ Maintained by Ahmed Ali Hussein Al-Janabi. This individual project is a small, i
 
 ## Demo
 
-This is a command-line source tool, so the example output is generated locally rather than represented by a hosted screenshot. Use a small authorized fixture first.
+[Open the hosted example](https://ahmedalihussein23.github.io/engineering-agent-skills/demos/web-motion-source-audit/). It shows actual output from the CLI run on the included synthetic fixture; the page itself does not execute Python or inspect another site.
+
+Reproduce the output from the central repository root:
+
+```bash
+python skills/web-motion-source-audit/scripts/audit_motion.py docs/demos/web-motion-source-audit/demo_fixture --format json
+```
+
+The findings are heuristic review prompts, not confirmed defects. The demo does not measure rendered behavior or performance.
 
 ## Installation
 
